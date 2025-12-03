@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">l4_seance_2</string>
+    <!-- Remplace par TON client web -->
+    <string name="default_web_client_id">700692441316-fdk303ogqidfmjq4rd6bee8i56ek8385.apps.googleusercontent.com</string>
+</resources>
